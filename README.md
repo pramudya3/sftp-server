@@ -21,8 +21,8 @@ This is a custom SFTP server implementation in Go that uses AWS S3 as its storag
 1.  **Clone the repository:**
 
     ```bash
-    git clone <repository-url>
-    cd sftpgo-clone
+    git clone https://github.com/pramudya3/sftp-server.git
+    cd sftp-server
     ```
 
 2.  **Install dependencies:**

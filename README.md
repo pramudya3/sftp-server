@@ -77,6 +77,25 @@ This is a custom SFTP server implementation in Go that uses AWS S3 as its storag
     # Password: password
     ```
 
+## Running with Docker
+
+You can also run the server using Docker and Docker Compose.
+
+1.  **Build and Start with Docker Compose:**
+
+    ```bash
+    docker-compose up -d --build
+    ```
+
+    This will start the server and map port `22` on your host to port `22` in the container.
+
+2.  **Connect to the Docker Instance:**
+
+    ```bash
+    sftp -P 22 user-1@localhost
+    # Password: password
+    ```
+
 ## Host Key Generation
 
 The server requires an RSA host key to securely identify itself to clients.
